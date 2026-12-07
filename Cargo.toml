@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "policy-factory",
+    "risk-pool",
+    "payout-engine",
+]
+
+[workspace.dependencies]
+soroban-sdk = { version = "30.0.0" }
+
+[workspace.package]
+rust-version = "1.81"
